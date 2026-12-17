@@ -71,7 +71,7 @@ const Home = () => {
               </p>
 
               <p className="pl-6 text-slate-300">
-                name: <span className="text-green-400">'Elijah'</span>,
+                name: <span className="text-green-400">'Elijah Serdan'</span>,
               </p>
 
               <p className="pl-6 text-slate-300">
