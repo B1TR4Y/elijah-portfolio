@@ -65,9 +65,13 @@ function Projects() {
                 <span className="text-slate-500">Project</span>
               </div>
 
-              <h3 className="mb-3 text-xl font-bold text-white">
-                {project.title}
-              </h3>
+          <h3 className="mb-2 text-xl font-bold text-white">
+  {project.title}
+</h3>
+
+<p className="mb-4 text-sm font-medium text-cyan-400">
+  Role: {project.Position}
+</p>
 
               <p className="mb-6 flex-1 leading-7 text-slate-400">
                 {project.description}
