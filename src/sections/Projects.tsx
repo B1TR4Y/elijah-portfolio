@@ -7,6 +7,13 @@ const projects = [
     technologies: ['C#', 'ASP.NET Core', '.NET 10', 'SQL Server'],
     status: 'In Progress',
   },
+    {
+    title: 'JLC-FEFO Tracker',
+    description:
+      'A web-based inventory application designed to manage products, categories, suppliers, users, and stock movements.',
+    technologies: ['VB.Net','SQL Server','Crystal Reports', 'Windows Forms'],
+    status: 'Still on Progress',
+  },
   {
     title: 'PeraTracker',
     description:

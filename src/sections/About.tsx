@@ -31,8 +31,8 @@ function About() {
             </h3>
 
             <div className="space-y-4 text-slate-300">
-              <p><span className="text-cyan-400">Name:</span> Elijah</p>
-              <p><span className="text-cyan-400">Role:</span> Software Developer</p>
+              <p><span className="text-cyan-400">Name:</span> Elijah Serdan</p>
+              <p><span className="text-cyan-400">Role:</span> IT Programmer</p>
               <p><span className="text-cyan-400">Backend:</span> C# / ASP.NET Core</p>
               <p><span className="text-cyan-400">Database:</span> SQL Server</p>
               <p><span className="text-cyan-400">Frontend:</span> React / TypeScript</p>
