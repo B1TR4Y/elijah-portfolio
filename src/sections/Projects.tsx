@@ -2,6 +2,7 @@
 const projects = [
   {
     title: 'Inventory Management System',
+    Position: 'Programmer',
     description:
       'A web-based inventory application designed to manage products, categories, suppliers, users, and stock movements.',
     technologies: ['C#', 'ASP.NET Core', '.NET 10', 'SQL Server'],
@@ -9,6 +10,7 @@ const projects = [
   },
     {
     title: 'JLC-FEFO Tracker',
+    Position: 'Tester',
     description:
       'A web-based inventory application designed to manage products, categories, suppliers, users, and stock movements.',
     technologies: ['VB.Net','SQL Server','Crystal Reports', 'Windows Forms'],
@@ -16,6 +18,7 @@ const projects = [
   },
   {
     title: 'PeraTracker',
+    Position: 'Programmer',
     description:
       'A personal budget tracking application designed to manage income, expenses, and financial records.',
     technologies: ['C#', 'ASP.NET Web API', 'React', 'MySQL'],
@@ -23,6 +26,7 @@ const projects = [
   },
   {
     title: 'CLI-COA2026',
+    Position: 'Programmer',
     description:
       'A Windows desktop application for handling laboratory-related records and generating reports.',
     technologies: ['VB.NET', 'Windows Forms', 'MS Access', 'Crystal Reports'],
